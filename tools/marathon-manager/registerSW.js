@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/tm-lab/tools/marathon-manager/sw.js', { scope: '/tm-lab/tools/marathon-manager/' })})}
